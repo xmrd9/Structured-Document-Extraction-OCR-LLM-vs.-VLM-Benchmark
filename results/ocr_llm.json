@@ -1,0 +1,996 @@
+[
+  {
+    "id": "doc01",
+    "method": "ocr_llm",
+    "seconds": 91.157,
+    "ocr_text": "INVOICE\n\nCedar & Finch Supply\n\nDocument no. INV-1041 Date 2026-04-02\n\nDESCRIPTION QTY / PRICE\n\nPrinter paper 4 boxes 72.00\nAMOUNT DUE: 128.40\nCurrent status: PAID\n\nReference copy | doc01\n",
+    "fields": {
+      "document_type": {
+        "value": "INVOICE",
+        "page": 1,
+        "evidence": "Reference copy | doc01",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "INV-1041",
+        "page": 1,
+        "evidence": "Cedar & Finch Supply | INVOICE | Document no. INV-1041",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "organization": {
+        "value": "Cedar & Finch Supply",
+        "page": 1,
+        "evidence": "Cedar & Finch Supply",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-04-02",
+        "page": 1,
+        "evidence": "Cedar & Finch Supply | INVOICE | Date 2026-04-02",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "amount": {
+        "value": "128.40",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 128.40",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "status": {
+        "value": "PAID",
+        "page": 1,
+        "evidence": "Current status: PAID",
+        "confidence": 0.95,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc02",
+    "method": "ocr_llm",
+    "seconds": 7.937,
+    "ocr_text": "INVOICE\nNorthstar Office Goods\nDocument no. INV-1042 Date 2026-04-07\nDETAILS\nDesk lamps | 3 units | 51.00\nTOTAL 86.25\nSTATUS DUE\nReference copy | doc02\n",
+    "fields": {
+      "document_type": {
+        "value": "INVOICE",
+        "page": 1,
+        "evidence": "INVOICE",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "INV-1042",
+        "page": 1,
+        "evidence": "INVOICE Northstar Office Goods Document no. INV-1042 Date 2026-04-07",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Northstar Office Goods",
+        "page": 1,
+        "evidence": "Northstar Office Goods",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-04-07",
+        "page": 1,
+        "evidence": "INVOICE Northstar Office Goods Document no. INV-1042 Date 2026-04-07",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "86.25",
+        "page": 1,
+        "evidence": "TOTAL 86.25",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "DUE",
+        "page": 1,
+        "evidence": "STATUS DUE",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc03",
+    "method": "ocr_llm",
+    "seconds": 8.552,
+    "ocr_text": "INVOICE\n\nMaple Street Books\n\nDocument no. INV-1043 Date 2026-04-09\n\nDESCRIPTION QTY / PRICE\n\nReference books 10 copies 190.00\nAMOUNT DUE: 214.90\nCurrent status: PAID\n\nReference copy | doc03\n",
+    "fields": {
+      "document_type": {
+        "value": "INVOICE",
+        "page": 1,
+        "evidence": "Maple Street Books\\nINVOICE\\n\\nDocument no. INV-1043 Date 2026-04-09",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "INV-1043",
+        "page": 1,
+        "evidence": "Maple Street Books\\nINVOICE\\n\\nDocument no. INV-1043 Date 2026-04-09",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "organization": {
+        "value": "Maple Street Books",
+        "page": 1,
+        "evidence": "Maple Street Books\\nINVOICE\\n\\nDocument no. INV-1043 Date 2026-04-09",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-04-09",
+        "page": 1,
+        "evidence": "Maple Street Books\\nINVOICE\\n\\nDocument no. INV-1043 Date 2026-04-09",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "amount": {
+        "value": "214.90",
+        "page": 1,
+        "evidence": "DESCRIPTION QTY / PRICE\\nReference books 10 copies 190.00\\nAMOUNT DUE: 214.90",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "status": {
+        "value": "PAID",
+        "page": 1,
+        "evidence": "Current status: PAID",
+        "confidence": 0.95,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc04",
+    "method": "ocr_llm",
+    "seconds": 6.433,
+    "ocr_text": "INVOICE\nHarborview Kitchen Co\nDocument no. INV-1044 Date 2026-04-12\nDETAILS\nCeramic mugs | 5 sets | 37.50\nTOTAL 49.75\nSTATUS OVERDUE\nReference copy | doc04\n",
+    "fields": {
+      "document_type": {
+        "value": "INVOICE",
+        "page": 1,
+        "evidence": "INVOICE",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "INV-1044",
+        "page": 1,
+        "evidence": "INVOICE Harborview Kitchen Co",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "organization": {
+        "value": "Harborview Kitchen Co",
+        "page": 1,
+        "evidence": "Harborview Kitchen Co",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-04-12",
+        "page": 1,
+        "evidence": "DETAILS\nCeramic mugs | 5 sets | 37.50",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "amount": {
+        "value": "49.75",
+        "page": 1,
+        "evidence": "TOTAL 49.75",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "status": {
+        "value": "OVERDUE",
+        "page": 1,
+        "evidence": "STATUS OVERDUE",
+        "confidence": 0.95,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc05",
+    "method": "ocr_llm",
+    "seconds": 7.088,
+    "ocr_text": "INVOICE\n\nBright Path Gardeners\n\nDocument no. INV-1045 Date 2026-04-15\n\nDESCRIPTION QTY / PRICE\n\nSeed trays 12 packs 246.00\nAMOUNT DUE: 302.10\nCurrent status: DUE\n\nReference copy | doc05\n",
+    "fields": {
+      "document_type": {
+        "value": "INVOICE",
+        "page": 1,
+        "evidence": "Reference copy | doc05",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "INV-1045",
+        "page": 1,
+        "evidence": "INVOICE Bright Path Gardeners Document no. INV-1045 Date 2026-04-15",
+        "confidence": 0.9,
+        "missing": false
+      },
+      "organization": {
+        "value": "Bright Path Gardeners",
+        "page": 1,
+        "evidence": "INVOICE Bright Path Gardeners",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-04-15",
+        "page": 1,
+        "evidence": "INVOICE Bright Path Gardeners Document no. INV-1045 Date 2026-04-15",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "302.10",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 302.10",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "DUE",
+        "page": 1,
+        "evidence": "Current status: DUE",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc06",
+    "method": "ocr_llm",
+    "seconds": 6.895,
+    "ocr_text": "RECEIPT\nJuniper Market\nDocument no. RC-2081 Date 2026-05-01\nDETAILS\nApples | 2 kg | 8.40\nTOTAL 34.62\nSTATUS COMPLETE\nReference copy | doc06\n",
+    "fields": {
+      "document_type": {
+        "value": "RECEIPT",
+        "page": 1,
+        "evidence": "Document no. RC-2081 Date 2026-05-01",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "RC-2081",
+        "page": 1,
+        "evidence": "Document no. RC-2081 Date 2026-05-01",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Juniper Market",
+        "page": 1,
+        "evidence": "Juniper Market",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-05-01",
+        "page": 1,
+        "evidence": "Document no. RC-2081 Date 2026-05-01",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "34.62",
+        "page": 1,
+        "evidence": "TOTAL 34.62",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "COMPLETE",
+        "page": 1,
+        "evidence": "STATUS COMPLETE",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc07",
+    "method": "ocr_llm",
+    "seconds": 6.601,
+    "ocr_text": "RECEIPT\nStationery Corner\nDocument no. RC-2082 Date 2026-05-03\nDESCRIPTION QTY / PRICE\nBlue notebooks 5 14.95\nAMOUNT DUE: 18.95\nCurrent status: COMPLETE\nReference copy | doc07\n",
+    "fields": {
+      "document_type": {
+        "value": "RECEIPT",
+        "page": 1,
+        "evidence": "Reference copy | doc07",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "RC-2082",
+        "page": 1,
+        "evidence": "RECEIPT Stationery Corner",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "organization": {
+        "value": "Stationery Corner",
+        "page": 1,
+        "evidence": "Stationery Corner",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-05-03",
+        "page": 1,
+        "evidence": "Document no. RC-2082 Date 2026-05-03",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "amount": {
+        "value": "18.95",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 18.95",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "status": {
+        "value": "COMPLETE",
+        "page": 1,
+        "evidence": "Current status: COMPLETE",
+        "confidence": 0.95,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc08",
+    "method": "ocr_llm",
+    "seconds": 6.7,
+    "ocr_text": "RECEIPT\nWillow Cafe\nDocument no. RC-2083 Date 2026-05-05\nDETAILS\nLunch bowls | 2 | 19.00\nTOTAL 22.50\nSTATUS REFUNDED\nReference copy | doc08\n",
+    "fields": {
+      "document_type": {
+        "value": "RECEIPT",
+        "page": 1,
+        "evidence": "RECEIPT",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "RC-2083",
+        "page": 1,
+        "evidence": "RECEIPT Date 2026-05-05",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "organization": {
+        "value": "Willow Cafe",
+        "page": 1,
+        "evidence": "RECEIPT Willow Cafe",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-05-05",
+        "page": 1,
+        "evidence": "RECEIPT Date 2026-05-05",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "amount": {
+        "value": "22.50",
+        "page": 1,
+        "evidence": "TOTAL 22.50",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "status": {
+        "value": "REFUNDED",
+        "page": 1,
+        "evidence": "STATUS REFUNDED",
+        "confidence": 0.95,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc09",
+    "method": "ocr_llm",
+    "seconds": 6.511,
+    "ocr_text": "RECEIPT\nGreenhouse Local\nDocument no. RC-2084 Date 2026-05-08\nDESCRIPTION QTY / PRICE\nBasil plants 6 42.00\nAMOUNT DUE: 57.30\nCurrent status: COMPLETE\nReference copy | doc09\n",
+    "fields": {
+      "document_type": {
+        "value": "RECEIPT",
+        "page": 1,
+        "evidence": "Reference copy | doc09",
+        "confidence": 0.9,
+        "missing": false
+      },
+      "document_id": {
+        "value": "RC-2084",
+        "page": 1,
+        "evidence": "Greenhouse Local | RC-2084",
+        "confidence": 0.9,
+        "missing": false
+      },
+      "organization": {
+        "value": "Greenhouse Local",
+        "page": 1,
+        "evidence": "Greenhouse Local",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-05-08",
+        "page": 1,
+        "evidence": "Document no. RC-2084 Date 2026-05-08",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "57.30",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 57.30",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "COMPLETE",
+        "page": 1,
+        "evidence": "Current status: COMPLETE",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc10",
+    "method": "ocr_llm",
+    "seconds": 7.465,
+    "ocr_text": "RECEIPT\nRiverside Hardware\nDocument no. RC-2085 Date 2026-05-10\nDETAILS\nWork gloves | 4 pairs | 36.00\nTOTAL 91.08\nSTATUS COMPLETE\nReference copy | doc10\n",
+    "fields": {
+      "document_type": {
+        "value": "RECEIPT",
+        "page": 1,
+        "evidence": "RECEIPT",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "RC-2085",
+        "page": 1,
+        "evidence": "Document no. RC-2085",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Riverside Hardware",
+        "page": 1,
+        "evidence": "Riverside Hardware",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-05-10",
+        "page": 1,
+        "evidence": "Document no. RC-2085 Date 2026-05-10",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "91.08",
+        "page": 1,
+        "evidence": "TOTAL 91.08",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "COMPLETE",
+        "page": 1,
+        "evidence": "STATUS COMPLETE",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc11",
+    "method": "ocr_llm",
+    "seconds": 6.76,
+    "ocr_text": "WORK ORDER\n\nElmwood Repair Desk\n\nDocument no. WO-3301 Date 2026-06-02\n\nDESCRIPTION QTY / PRICE\n\nLamp rewiring 1 job 75.00\nAMOUNT DUE: 75.00\nCurrent status: OPEN\n\nReference copy | doc11\n",
+    "fields": {
+      "document_type": {
+        "value": "WORK ORDER",
+        "page": 1,
+        "evidence": "Reference copy | doc11",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "WO-3301",
+        "page": 1,
+        "evidence": "Document no. WO-3301 Date 2026-06-02",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "organization": {
+        "value": "Elmwood Repair Desk",
+        "page": 1,
+        "evidence": "Elmwood Repair Desk",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-06-02",
+        "page": 1,
+        "evidence": "Document no. WO-3301 Date 2026-06-02",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "75.00",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 75.00",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "OPEN",
+        "page": 1,
+        "evidence": "Current status: OPEN",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc12",
+    "method": "ocr_llm",
+    "seconds": 6.562,
+    "ocr_text": "WORK ORDER\nPine Hill Bicycle Shop\nDocument no. WO-3302 Date 2026-06-04\nDETAILS\nBrake adjustment | 1 job | 42.50\nTOTAL 42.50\nSTATUS CLOSED\nReference copy | doc12\n",
+    "fields": {
+      "document_type": {
+        "value": "WORK ORDER",
+        "page": 1,
+        "evidence": "WORK ORDER",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "WO-3302",
+        "page": 1,
+        "evidence": "Document no. WO-3302",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "organization": {
+        "value": "Pine Hill Bicycle Shop",
+        "page": 1,
+        "evidence": "Pine Hill Bicycle Shop",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-06-04",
+        "page": 1,
+        "evidence": "Document no. WO-3302 Date 2026-06-04",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "amount": {
+        "value": "42.50",
+        "page": 1,
+        "evidence": "TOTAL 42.50",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "status": {
+        "value": "CLOSED",
+        "page": 1,
+        "evidence": "STATUS CLOSED",
+        "confidence": 0.95,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc13",
+    "method": "ocr_llm",
+    "seconds": 6.476,
+    "ocr_text": "WORK ORDER\n\nWest Gate Print Room\n\nDocument no. WO-3303 Date 2026-06-06\n\nDESCRIPTION QTY / PRICE\n\nPoster run 40 prints 118.00\nAMOUNT DUE: 118.00\nCurrent status: OPEN\n\nReference copy | doc13\n",
+    "fields": {
+      "document_type": {
+        "value": "WORK ORDER",
+        "page": 1,
+        "evidence": "Reference copy | doc13",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "WO-3303",
+        "page": 1,
+        "evidence": "WORK ORDER",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "organization": {
+        "value": "West Gate Print Room",
+        "page": 1,
+        "evidence": "West Gate Print Room",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-06-06",
+        "page": 1,
+        "evidence": "2026-06-06",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "amount": {
+        "value": "118.00",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 118.00",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "status": {
+        "value": "OPEN",
+        "page": 1,
+        "evidence": "Current status: OPEN",
+        "confidence": 0.95,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc14",
+    "method": "ocr_llm",
+    "seconds": 7.444,
+    "ocr_text": "WORK ORDER\nLakeside Sewing Studio\nDocument no. WO-3304 Date 2026-06-09\nDETAILS\nCoat repair | 1 item | 29.90\nTOTAL 29.90\nSTATUS ON HOLD\nReference copy | doc14\n",
+    "fields": {
+      "document_type": {
+        "value": "WORK ORDER",
+        "page": 1,
+        "evidence": "Reference copy | doc14",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "WO-3304",
+        "page": 1,
+        "evidence": "Lakeside Sewing Studio",
+        "confidence": 0.98,
+        "missing": false
+      },
+      "organization": {
+        "value": "Lakeside Sewing Studio",
+        "page": 1,
+        "evidence": "Lakeside Sewing Studio",
+        "confidence": 0.99,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-06-09",
+        "page": 1,
+        "evidence": "Document no. WO-3304 Date 2026-06-09",
+        "confidence": 0.97,
+        "missing": false
+      },
+      "amount": {
+        "value": "29.90",
+        "page": 1,
+        "evidence": "TOTAL 29.90",
+        "confidence": 0.99,
+        "missing": false
+      },
+      "status": {
+        "value": "ON HOLD",
+        "page": 1,
+        "evidence": "STATUS ON HOLD",
+        "confidence": 0.96,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc15",
+    "method": "ocr_llm",
+    "seconds": 6.263,
+    "ocr_text": "WORK ORDER\nAcorn Tech Support\nDocument no. WO-3305 Date 2026-06-11\nDESCRIPTION QTY / PRICE\nKeyboard service 1 unit 64.00\nAMOUNT DUE: 64.00\nCurrent status: CLOSED\nReference copy | doc15\n",
+    "fields": {
+      "document_type": {
+        "value": "WORK ORDER",
+        "page": 1,
+        "evidence": "Reference copy | doc15",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "WO-3305",
+        "page": 1,
+        "evidence": "WORK ORDER",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "organization": {
+        "value": "Acorn Tech Support",
+        "page": 1,
+        "evidence": "Acorn Tech Support",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-06-11",
+        "page": 1,
+        "evidence": "DESCRIPTION QTY / PRICE",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "amount": {
+        "value": "64.00",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 64.00",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "status": {
+        "value": "CLOSED",
+        "page": 1,
+        "evidence": "DESCRIPTION QTY / PRICE",
+        "confidence": 0.95,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc16",
+    "method": "ocr_llm",
+    "seconds": 7.033,
+    "ocr_text": "DELIVERY NOTE\nMeadow Lane Ceramics\nDocument no. DN-4410 Date 2026-07-01\nDETAILS\nBowls | 12 cartons | 156.00\nTOTAL 156.00\nSTATUS SHIPPED\nReference copy | deci6\n",
+    "fields": {
+      "document_type": {
+        "value": "DELIVERY NOTE",
+        "page": 1,
+        "evidence": "Document no. DN-4410 Date 2026-07-01",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "DN-4410",
+        "page": 1,
+        "evidence": "Document no. DN-4410 Date 2026-07-01",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Meadow Lane Ceramics",
+        "page": 1,
+        "evidence": "Meadow Lane Ceramics",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-07-01",
+        "page": 1,
+        "evidence": "Document no. DN-4410 Date 2026-07-01",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "156.00",
+        "page": 1,
+        "evidence": "TOTAL 156.00",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "SHIPPED",
+        "page": 1,
+        "evidence": "STATUS SHIPPED",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc17",
+    "method": "ocr_llm",
+    "seconds": 5.705,
+    "ocr_text": "DELIVERY NOTE\nCobalt Paper Works\nDocument no. DN-4414 Date 2026-07-03\nDESCRIPTION QTY / PRICE\nCard stock 6reams 86.20\nAMOUNT DUE: 88.20\nCurrent status: IN TRANSIT\nReference copy | deci?\n",
+    "fields": {
+      "document_type": {
+        "value": "DELIVERY NOTE",
+        "page": 1,
+        "evidence": "Reference copy | deci?",
+        "missing": false
+      },
+      "document_id": {
+        "value": "DN-4414",
+        "page": 1,
+        "evidence": "Cobalt Paper Works",
+        "missing": false
+      },
+      "organization": {
+        "value": "Cobalt Paper Works",
+        "page": 1,
+        "evidence": "Cobalt Paper Works",
+        "missing": false
+      },
+      "date": {
+        "value": "2026-07-03",
+        "page": 1,
+        "evidence": "Cobalt Paper Works",
+        "missing": false
+      },
+      "amount": {
+        "value": "88.20",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 88.20",
+        "missing": false
+      },
+      "status": {
+        "value": "IN TRANSIT",
+        "page": 1,
+        "evidence": "Current status: IN TRANSIT",
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc18",
+    "method": "ocr_llm",
+    "seconds": 7.209,
+    "ocr_text": "DELIVERY NOTE\nOrchard Tool Library\nDocument no. DN-4412 Date 2026-07-05\nDETAILS\nPruning shears | 3 tools | 0.00\nTOTAL 0.00\nSTATUS DELIVERED\nReference copy | doc18\n",
+    "fields": {
+      "document_type": {
+        "value": "DELIVERY NOTE",
+        "page": 1,
+        "evidence": "DELIVERY NOTE",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "DN-4412",
+        "page": 1,
+        "evidence": "Document no. DN-4412",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "organization": {
+        "value": "Orchard Tool Library",
+        "page": 1,
+        "evidence": "Orchard Tool Library",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-07-05",
+        "page": 1,
+        "evidence": "Date 2026-07-05",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "amount": {
+        "value": "0.00",
+        "page": 1,
+        "evidence": "TOTAL 0.00",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "status": {
+        "value": "DELIVERED",
+        "page": 1,
+        "evidence": "STATUS DELIVERED",
+        "confidence": 0.95,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc19",
+    "method": "ocr_llm",
+    "seconds": 7.777,
+    "ocr_text": "DELIVERY NOTE\nSilver Birch Events\nDocument no. DN-4413 Date 2026-07-08\nDESCRIPTION QTY / PRICE\nFolding chairs 20 240.00\nAMOUNT DUE: 240.00\nCurrent status: DELAYED\nReference copy | doc19\n",
+    "fields": {
+      "document_type": {
+        "value": "DELIVERY NOTE",
+        "page": 1,
+        "evidence": "Reference copy | doc19",
+        "confidence": 0.95,
+        "missing": false
+      },
+      "document_id": {
+        "value": "DN-4413",
+        "page": 1,
+        "evidence": "DELIVERY NOTE Silver Birch Events Document no. DN-4413 Date 2026-07-08",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Silver Birch Events",
+        "page": 1,
+        "evidence": "DELIVERY NOTE Silver Birch Events",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-07-08",
+        "page": 1,
+        "evidence": "DELIVERY NOTE Silver Birch Events Document no. DN-4413 Date 2026-07-08",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "240.00",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 240.00",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "DELAYED",
+        "page": 1,
+        "evidence": "Current status: DELAYED",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc20",
+    "method": "ocr_llm",
+    "seconds": 8.155,
+    "ocr_text": "DELIVERY NOTE\nBlue Finch Music Room\nDocument no. DN-4414 Date 2026-07-10\nDETAILS\nMusic stands | 5 | 63.75\nTOTAL 63.75\nSTATUS DELIVERED\nReference copy | dec2d\n",
+    "fields": {
+      "document_type": {
+        "value": "DELIVERY NOTE",
+        "page": 1,
+        "evidence": "Blue Finch Music Room Document no. DN-4414 Date 2026-07-10",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "DN-4414",
+        "page": 1,
+        "evidence": "Blue Finch Music Room Document no. DN-4414 Date 2026-07-10",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Blue Finch Music Room",
+        "page": 1,
+        "evidence": "Blue Finch Music Room Document no. DN-4414 Date 2026-07-10",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-07-10",
+        "page": 1,
+        "evidence": "Blue Finch Music Room Document no. DN-4414 Date 2026-07-10",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "63.75",
+        "page": 1,
+        "evidence": "TOTAL 63.75",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "DELIVERED",
+        "page": 1,
+        "evidence": "STATUS DELIVERED",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  }
+]

@@ -1,0 +1,182 @@
+﻿{
+    "doc13":  {
+                  "condition":  "table_layout_a",
+                  "organization":  "West Gate Print Room",
+                  "amount":  "118.00",
+                  "date":  "2026-06-06",
+                  "document_id":  "WO-3303",
+                  "document_type":  "Work Order",
+                  "status":  "OPEN"
+              },
+    "doc17":  {
+                  "condition":  "low_quality",
+                  "organization":  "Cobalt Paper Works",
+                  "amount":  "88.20",
+                  "date":  "2026-07-03",
+                  "document_id":  "DN-4411",
+                  "document_type":  "Delivery Note",
+                  "status":  "IN TRANSIT"
+              },
+    "doc19":  {
+                  "condition":  "low_quality",
+                  "organization":  "Silver Birch Events",
+                  "amount":  "240.00",
+                  "date":  "2026-07-08",
+                  "document_id":  "DN-4413",
+                  "document_type":  "Delivery Note",
+                  "status":  "DELAYED"
+              },
+    "doc11":  {
+                  "condition":  "table_layout_a",
+                  "organization":  "Elmwood Repair Desk",
+                  "amount":  "75.00",
+                  "date":  "2026-06-02",
+                  "document_id":  "WO-3301",
+                  "document_type":  "Work Order",
+                  "status":  "OPEN"
+              },
+    "doc01":  {
+                  "condition":  "table_layout_a",
+                  "organization":  "Cedar \u0026 Finch Supply",
+                  "amount":  "128.40",
+                  "date":  "2026-04-02",
+                  "document_id":  "INV-1041",
+                  "document_type":  "Invoice",
+                  "status":  "PAID"
+              },
+    "doc03":  {
+                  "condition":  "table_layout_a",
+                  "organization":  "Maple Street Books",
+                  "amount":  "214.90",
+                  "date":  "2026-04-09",
+                  "document_id":  "INV-1043",
+                  "document_type":  "Invoice",
+                  "status":  "PAID"
+              },
+    "doc09":  {
+                  "condition":  "table_layout_a",
+                  "organization":  "Greenhouse Local",
+                  "amount":  "57.30",
+                  "date":  "2026-05-08",
+                  "document_id":  "RC-2084",
+                  "document_type":  "Receipt",
+                  "status":  "COMPLETE"
+              },
+    "doc18":  {
+                  "condition":  "low_quality",
+                  "organization":  "Orchard Tool Library",
+                  "amount":  "0.00",
+                  "date":  "2026-07-05",
+                  "document_id":  "DN-4412",
+                  "document_type":  "Delivery Note",
+                  "status":  "DELIVERED"
+              },
+    "doc12":  {
+                  "condition":  "table_layout_b",
+                  "organization":  "Pine Hill Bicycle Shop",
+                  "amount":  "42.50",
+                  "date":  "2026-06-04",
+                  "document_id":  "WO-3302",
+                  "document_type":  "Work Order",
+                  "status":  "CLOSED"
+              },
+    "doc02":  {
+                  "condition":  "table_layout_b",
+                  "organization":  "Northstar Office Goods",
+                  "amount":  "86.25",
+                  "date":  "2026-04-07",
+                  "document_id":  "INV-1042",
+                  "document_type":  "Invoice",
+                  "status":  "DUE"
+              },
+    "doc08":  {
+                  "condition":  "table_layout_b",
+                  "organization":  "Willow Cafe",
+                  "amount":  "22.50",
+                  "date":  "2026-05-05",
+                  "document_id":  "RC-2083",
+                  "document_type":  "Receipt",
+                  "status":  "REFUNDED"
+              },
+    "doc04":  {
+                  "condition":  "table_layout_b",
+                  "organization":  "Harborview Kitchen Co",
+                  "amount":  "49.75",
+                  "date":  "2026-04-12",
+                  "document_id":  "INV-1044",
+                  "document_type":  "Invoice",
+                  "status":  "OVERDUE"
+              },
+    "doc10":  {
+                  "condition":  "table_layout_b",
+                  "organization":  "Riverside Hardware",
+                  "amount":  "91.08",
+                  "date":  "2026-05-10",
+                  "document_id":  "RC-2085",
+                  "document_type":  "Receipt",
+                  "status":  "COMPLETE"
+              },
+    "doc15":  {
+                  "condition":  "table_layout_a",
+                  "organization":  "Acorn Tech Support",
+                  "amount":  "64.00",
+                  "date":  "2026-06-11",
+                  "document_id":  "WO-3305",
+                  "document_type":  "Work Order",
+                  "status":  "CLOSED"
+              },
+    "doc05":  {
+                  "condition":  "table_layout_a",
+                  "organization":  "Bright Path Gardeners",
+                  "amount":  "302.10",
+                  "date":  "2026-04-15",
+                  "document_id":  "INV-1045",
+                  "document_type":  "Invoice",
+                  "status":  "DUE"
+              },
+    "doc07":  {
+                  "condition":  "table_layout_a",
+                  "organization":  "Stationery Corner",
+                  "amount":  "18.95",
+                  "date":  "2026-05-03",
+                  "document_id":  "RC-2082",
+                  "document_type":  "Receipt",
+                  "status":  "COMPLETE"
+              },
+    "doc20":  {
+                  "condition":  "low_quality",
+                  "organization":  "Blue Finch Music Room",
+                  "amount":  "63.75",
+                  "date":  "2026-07-10",
+                  "document_id":  "DN-4414",
+                  "document_type":  "Delivery Note",
+                  "status":  "DELIVERED"
+              },
+    "doc14":  {
+                  "condition":  "table_layout_b",
+                  "organization":  "Lakeside Sewing Studio",
+                  "amount":  "29.90",
+                  "date":  "2026-06-09",
+                  "document_id":  "WO-3304",
+                  "document_type":  "Work Order",
+                  "status":  "ON HOLD"
+              },
+    "doc16":  {
+                  "condition":  "low_quality",
+                  "organization":  "Meadow Lane Ceramics",
+                  "amount":  "156.00",
+                  "date":  "2026-07-01",
+                  "document_id":  "DN-4410",
+                  "document_type":  "Delivery Note",
+                  "status":  "SHIPPED"
+              },
+    "doc06":  {
+                  "condition":  "table_layout_b",
+                  "organization":  "Juniper Market",
+                  "amount":  "34.62",
+                  "date":  "2026-05-01",
+                  "document_id":  "RC-2081",
+                  "document_type":  "Receipt",
+                  "status":  "COMPLETE"
+              }
+}

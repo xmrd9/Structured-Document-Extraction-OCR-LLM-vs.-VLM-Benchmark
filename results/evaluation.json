@@ -1,0 +1,62 @@
+{
+  "ocr_llm": {
+    "documents": 20,
+    "fields_correct": 119,
+    "fields_total": 120,
+    "field_accuracy": 0.9917,
+    "citation_coverage": 1.0,
+    "mean_latency_seconds": 11.236,
+    "field_accuracy_by_condition": {
+      "table_layout_a": {
+        "correct": 48,
+        "total": 48,
+        "field_accuracy": 1.0
+      },
+      "table_layout_b": {
+        "correct": 42,
+        "total": 42,
+        "field_accuracy": 1.0
+      },
+      "low_quality": {
+        "correct": 29,
+        "total": 30,
+        "field_accuracy": 0.9667
+      }
+    },
+    "errors": [
+      {
+        "id": "doc17",
+        "condition": "low_quality",
+        "field": "document_id",
+        "expected": "DN-4411",
+        "predicted": "DN-4414"
+      }
+    ]
+  },
+  "vision": {
+    "documents": 20,
+    "fields_correct": 120,
+    "fields_total": 120,
+    "field_accuracy": 1.0,
+    "citation_coverage": 1.0,
+    "mean_latency_seconds": 12.824,
+    "field_accuracy_by_condition": {
+      "table_layout_a": {
+        "correct": 48,
+        "total": 48,
+        "field_accuracy": 1.0
+      },
+      "table_layout_b": {
+        "correct": 42,
+        "total": 42,
+        "field_accuracy": 1.0
+      },
+      "low_quality": {
+        "correct": 30,
+        "total": 30,
+        "field_accuracy": 1.0
+      }
+    },
+    "errors": []
+  }
+}

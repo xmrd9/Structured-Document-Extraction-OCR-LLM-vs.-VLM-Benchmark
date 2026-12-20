@@ -1,0 +1,982 @@
+[
+  {
+    "id": "doc01",
+    "method": "vision",
+    "seconds": 26.826,
+    "fields": {
+      "document_type": {
+        "value": "INVOICE",
+        "page": 1,
+        "evidence": "INVOICE",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "INV-1041",
+        "page": 1,
+        "evidence": "Document no. INV-1041",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Cedar & Finch Supply",
+        "page": 1,
+        "evidence": "Cedar & Finch Supply",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-04-02",
+        "page": 1,
+        "evidence": "Date 2026-04-02",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "128.40",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 128.40",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "PAID",
+        "page": 1,
+        "evidence": "Current status: PAID",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc02",
+    "method": "vision",
+    "seconds": 11.951,
+    "fields": {
+      "document_type": {
+        "value": "INVOICE",
+        "page": 1,
+        "evidence": "INVOICE",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "INV-1042",
+        "page": 1,
+        "evidence": "Document no. INV-1042",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Northstar Office Goods",
+        "page": 1,
+        "evidence": "Northstar Office Goods",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-04-07",
+        "page": 1,
+        "evidence": "Date 2026-04-07",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "86.25",
+        "page": 1,
+        "evidence": "TOTAL 86.25",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "DUE",
+        "page": 1,
+        "evidence": "STATUS DUE",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc03",
+    "method": "vision",
+    "seconds": 12.06,
+    "fields": {
+      "document_type": {
+        "value": "INVOICE",
+        "page": 1,
+        "evidence": "INVOICE",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "INV-1043",
+        "page": 1,
+        "evidence": "Document no. INV-1043",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Maple Street Books",
+        "page": 1,
+        "evidence": "Maple Street Books",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-04-09",
+        "page": 1,
+        "evidence": "Date 2026-04-09",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "214.90",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 214.90",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "PAID",
+        "page": 1,
+        "evidence": "Current status: PAID",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc04",
+    "method": "vision",
+    "seconds": 12.045,
+    "fields": {
+      "document_type": {
+        "value": "INVOICE",
+        "page": 1,
+        "evidence": "INVOICE",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "INV-1044",
+        "page": 1,
+        "evidence": "Document no. INV-1044",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Harborview Kitchen Co",
+        "page": 1,
+        "evidence": "Harborview Kitchen Co",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-04-12",
+        "page": 1,
+        "evidence": "Date 2026-04-12",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "49.75",
+        "page": 1,
+        "evidence": "TOTAL 49.75",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "OVERDUE",
+        "page": 1,
+        "evidence": "STATUS OVERDUE",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc05",
+    "method": "vision",
+    "seconds": 12.138,
+    "fields": {
+      "document_type": {
+        "value": "INVOICE",
+        "page": 1,
+        "evidence": "INVOICE",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "INV-1045",
+        "page": 1,
+        "evidence": "Document no. INV-1045",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Bright Path Gardeners",
+        "page": 1,
+        "evidence": "Bright Path Gardeners",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-04-15",
+        "page": 1,
+        "evidence": "Date 2026-04-15",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "302.10",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 302.10",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "DUE",
+        "page": 1,
+        "evidence": "Current status: DUE",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc06",
+    "method": "vision",
+    "seconds": 12.014,
+    "fields": {
+      "document_type": {
+        "value": "RECEIPT",
+        "page": 1,
+        "evidence": "RECEIPT",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "RC-2081",
+        "page": 1,
+        "evidence": "Document no. RC-2081",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Juniper Market",
+        "page": 1,
+        "evidence": "Juniper Market",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-05-01",
+        "page": 1,
+        "evidence": "Date 2026-05-01",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "34.62",
+        "page": 1,
+        "evidence": "TOTAL 34.62",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "COMPLETE",
+        "page": 1,
+        "evidence": "STATUS COMPLETE",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc07",
+    "method": "vision",
+    "seconds": 12.154,
+    "fields": {
+      "document_type": {
+        "value": "RECEIPT",
+        "page": 1,
+        "evidence": "RECEIPT",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "RC-2082",
+        "page": 1,
+        "evidence": "Document no. RC-2082",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Stationery Corner",
+        "page": 1,
+        "evidence": "Stationery Corner",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-05-03",
+        "page": 1,
+        "evidence": "Date 2026-05-03",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "18.95",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 18.95",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "COMPLETE",
+        "page": 1,
+        "evidence": "Current status: COMPLETE",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc08",
+    "method": "vision",
+    "seconds": 11.909,
+    "fields": {
+      "document_type": {
+        "value": "RECEIPT",
+        "page": 1,
+        "evidence": "RECEIPT",
+        "confidence": 1,
+        "missing": false
+      },
+      "document_id": {
+        "value": "RC-2083",
+        "page": 1,
+        "evidence": "Document no. RC-2083",
+        "confidence": 1,
+        "missing": false
+      },
+      "organization": {
+        "value": "Willow Cafe",
+        "page": 1,
+        "evidence": "Willow Cafe",
+        "confidence": 1,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-05-05",
+        "page": 1,
+        "evidence": "Date 2026-05-05",
+        "confidence": 1,
+        "missing": false
+      },
+      "amount": {
+        "value": "22.50",
+        "page": 1,
+        "evidence": "TOTAL 22.50",
+        "confidence": 1,
+        "missing": false
+      },
+      "status": {
+        "value": "REFUNDED",
+        "page": 1,
+        "evidence": "STATUS REFUNDED",
+        "confidence": 1,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc09",
+    "method": "vision",
+    "seconds": 12.137,
+    "fields": {
+      "document_type": {
+        "value": "RECEIPT",
+        "page": 1,
+        "evidence": "RECEIPT",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "RC-2084",
+        "page": 1,
+        "evidence": "Document no. RC-2084",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Greenhouse Local",
+        "page": 1,
+        "evidence": "Greenhouse Local",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-05-08",
+        "page": 1,
+        "evidence": "Date 2026-05-08",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "57.30",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 57.30",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "COMPLETE",
+        "page": 1,
+        "evidence": "Current status: COMPLETE",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc10",
+    "method": "vision",
+    "seconds": 12.102,
+    "fields": {
+      "document_type": {
+        "value": "RECEIPT",
+        "page": 1,
+        "evidence": "RECEIPT",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "RC-2085",
+        "page": 1,
+        "evidence": "Document no. RC-2085",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Riverside Hardware",
+        "page": 1,
+        "evidence": "Riverside Hardware",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-05-10",
+        "page": 1,
+        "evidence": "Date 2026-05-10",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "91.08",
+        "page": 1,
+        "evidence": "TOTAL 91.08",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "COMPLETE",
+        "page": 1,
+        "evidence": "STATUS COMPLETE",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc11",
+    "method": "vision",
+    "seconds": 12.132,
+    "fields": {
+      "document_type": {
+        "value": "WORK ORDER",
+        "page": 1,
+        "evidence": "WORK ORDER",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "WO-3301",
+        "page": 1,
+        "evidence": "Document no. WO-3301",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Elmwood Repair Desk",
+        "page": 1,
+        "evidence": "Elmwood Repair Desk",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-06-02",
+        "page": 1,
+        "evidence": "Date 2026-06-02",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "75.00",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 75.00",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "OPEN",
+        "page": 1,
+        "evidence": "Current status: OPEN",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc12",
+    "method": "vision",
+    "seconds": 12.179,
+    "fields": {
+      "document_type": {
+        "value": "WORK ORDER",
+        "page": 1,
+        "evidence": "WORK ORDER",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "WO-3302",
+        "page": 1,
+        "evidence": "Document no. WO-3302",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Pine Hill Bicycle Shop",
+        "page": 1,
+        "evidence": "Pine Hill Bicycle Shop",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-06-04",
+        "page": 1,
+        "evidence": "Date 2026-06-04",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "42.50",
+        "page": 1,
+        "evidence": "Brake adjustment | 1 job | 42.50",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "CLOSED",
+        "page": 1,
+        "evidence": "STATUS CLOSED",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc13",
+    "method": "vision",
+    "seconds": 12.102,
+    "fields": {
+      "document_type": {
+        "value": "WORK ORDER",
+        "page": 1,
+        "evidence": "WORK ORDER",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "WO-3303",
+        "page": 1,
+        "evidence": "Document no. WO-3303",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "West Gate Print Room",
+        "page": 1,
+        "evidence": "West Gate Print Room",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-06-06",
+        "page": 1,
+        "evidence": "Date 2026-06-06",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "118.00",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 118.00",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "OPEN",
+        "page": 1,
+        "evidence": "Current status: OPEN",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc14",
+    "method": "vision",
+    "seconds": 12.051,
+    "fields": {
+      "document_type": {
+        "value": "WORK ORDER",
+        "page": 1,
+        "evidence": "WORK ORDER",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "WO-3304",
+        "page": 1,
+        "evidence": "Document no. WO-3304",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Lakeside Sewing Studio",
+        "page": 1,
+        "evidence": "Lakeside Sewing Studio",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-06-09",
+        "page": 1,
+        "evidence": "Date 2026-06-09",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "29.90",
+        "page": 1,
+        "evidence": "29.90",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "ON HOLD",
+        "page": 1,
+        "evidence": "STATUS ON HOLD",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc15",
+    "method": "vision",
+    "seconds": 12.129,
+    "fields": {
+      "document_type": {
+        "value": "WORK ORDER",
+        "page": 1,
+        "evidence": "WORK ORDER",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "WO-3305",
+        "page": 1,
+        "evidence": "Document no. WO-3305",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Acorn Tech Support",
+        "page": 1,
+        "evidence": "Acorn Tech Support",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-06-11",
+        "page": 1,
+        "evidence": "Date 2026-06-11",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "64.00",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 64.00",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "CLOSED",
+        "page": 1,
+        "evidence": "Current status: CLOSED",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc16",
+    "method": "vision",
+    "seconds": 12.157,
+    "fields": {
+      "document_type": {
+        "value": "DELIVERY NOTE",
+        "page": 1,
+        "evidence": "DELIVERY NOTE",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "DN-4410",
+        "page": 1,
+        "evidence": "Document no. DN-4410",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Meadow Lane Ceramics",
+        "page": 1,
+        "evidence": "Meadow Lane Ceramics",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-07-01",
+        "page": 1,
+        "evidence": "Date 2026-07-01",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "156.00",
+        "page": 1,
+        "evidence": "156.00",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "SHIPPED",
+        "page": 1,
+        "evidence": "STATUS SHIPPED",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc17",
+    "method": "vision",
+    "seconds": 12.166,
+    "fields": {
+      "document_type": {
+        "value": "DELIVERY NOTE",
+        "page": 1,
+        "evidence": "DELIVERY NOTE",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "DN-4411",
+        "page": 1,
+        "evidence": "Document no. DN-4411",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Cobalt Paper Works",
+        "page": 1,
+        "evidence": "Cobalt Paper Works",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-07-03",
+        "page": 1,
+        "evidence": "Date 2026-07-03",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "88.20",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 88.20",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "IN TRANSIT",
+        "page": 1,
+        "evidence": "Current status: IN TRANSIT",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc18",
+    "method": "vision",
+    "seconds": 12.006,
+    "fields": {
+      "document_type": {
+        "value": "DELIVERY NOTE",
+        "page": 1,
+        "evidence": "DELIVERY NOTE",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "DN-4412",
+        "page": 1,
+        "evidence": "Document no. DN-4412",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Orchard Tool Library",
+        "page": 1,
+        "evidence": "Orchard Tool Library",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-07-05",
+        "page": 1,
+        "evidence": "Date 2026-07-05",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "0.00",
+        "page": 1,
+        "evidence": "TOTAL 0.00",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "DELIVERED",
+        "page": 1,
+        "evidence": "STATUS DELIVERED",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc19",
+    "method": "vision",
+    "seconds": 12.167,
+    "fields": {
+      "document_type": {
+        "value": "DELIVERY NOTE",
+        "page": 1,
+        "evidence": "DELIVERY NOTE",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "DN-4413",
+        "page": 1,
+        "evidence": "Document no. DN-4413",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Silver Birch Events",
+        "page": 1,
+        "evidence": "Silver Birch Events",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-07-08",
+        "page": 1,
+        "evidence": "Date 2026-07-08",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "240.00",
+        "page": 1,
+        "evidence": "AMOUNT DUE: 240.00",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "DELAYED",
+        "page": 1,
+        "evidence": "Current status: DELAYED",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  },
+  {
+    "id": "doc20",
+    "method": "vision",
+    "seconds": 12.059,
+    "fields": {
+      "document_type": {
+        "value": "DELIVERY NOTE",
+        "page": 1,
+        "evidence": "DELIVERY NOTE",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "document_id": {
+        "value": "DN-4414",
+        "page": 1,
+        "evidence": "Document no. DN-4414",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "organization": {
+        "value": "Blue Finch Music Room",
+        "page": 1,
+        "evidence": "Blue Finch Music Room",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "date": {
+        "value": "2026-07-10",
+        "page": 1,
+        "evidence": "Date 2026-07-10",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "amount": {
+        "value": "63.75",
+        "page": 1,
+        "evidence": "TOTAL 63.75",
+        "confidence": 1.0,
+        "missing": false
+      },
+      "status": {
+        "value": "DELIVERED",
+        "page": 1,
+        "evidence": "STATUS DELIVERED",
+        "confidence": 1.0,
+        "missing": false
+      }
+    }
+  }
+]
