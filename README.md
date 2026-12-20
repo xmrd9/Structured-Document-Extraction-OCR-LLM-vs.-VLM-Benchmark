@@ -84,7 +84,7 @@ python evaluate.py --labels labels.json --inputs results/ocr_llm.json results/vi
 
 The report includes exact normalized field accuracy, average processing latency, page-citation coverage, and field accuracy by document condition for each pipeline. Review the `errors` list for every wrong field. Also manually check evidence snippets: citation coverage only verifies that a field has page 1 and a quote, not that the quote truly supports the extracted value.
 
-## 7. Optional advanced challenge: page-level citations
+## 7. Page-level citations
 
 The shared schema implements page citations. For every extracted field, keep its value next to the source `page` and `evidence` quote. Example:
 
