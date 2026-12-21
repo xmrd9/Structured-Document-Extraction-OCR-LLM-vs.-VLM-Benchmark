@@ -1,6 +1,6 @@
-# Multimodal document understanding starter
+# Multimodal document understanding 
 
-This project implements the assignment with 20 synthetic document pages, a local OCR-plus-LLM pipeline, a local vision-language pipeline, a shared extraction schema, and field-accuracy/latency/citation evaluation. The documents contain harmless fictional business records and tabular line items. Model inference runs through Ollama on your computer, without an API key or hosted-model API charges. Downloading models uses internet and disk space; inference uses your computer's resources.
+This project implements the project with 20 synthetic document pages, a local OCR-plus-LLM pipeline, a local vision-language pipeline, a shared extraction schema, and field-accuracy/latency/citation evaluation. The documents contain fictional business records and tabular line items. Model inference runs through Ollama on your computer, without an API key. Downloading models uses internet and disk space; inference uses your computer's resources.
 
 ## 1. Dataset
 
@@ -12,7 +12,7 @@ Regenerate the pages on Windows:
 powershell -NoProfile -ExecutionPolicy Bypass -File .\generate_dataset.ps1
 ```
 
-The generator uses only Windows PowerShell and System.Drawing. The data is synthetic, so it is safe to share. For a stronger study, add real permission-cleared documents, remove personal information, and label the same six target fields.
+The generator uses only Windows PowerShell and System.Drawing. The data is synthetic, so it is safe to share. 
 
 ## 2. Install software
 
