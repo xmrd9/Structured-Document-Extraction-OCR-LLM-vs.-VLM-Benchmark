@@ -100,6 +100,4 @@ The shared schema implements page citations. For every extracted field, keep its
 
 For multipage documents, process all pages with stable page numbers and require the model to cite the page where each value appears. If a value is supported across pages, retain one citation per supporting page in an expanded `citations` array. Add a human review queue for low-confidence fields (for example, confidence below 0.75) and compare citation accuracy as well as citation coverage.
 
-## Deliverables and report
 
-Submit both pipelines, `documents/`, `manifest.csv`, `labels.json`, example output JSON files, and `results/evaluation.json`. In the comparison report, discuss field-level errors, table/layout effects, low-quality page results, processing latency, and how often page citations were present and correct. The included dataset is synthetic and single-page; real multipage scans can extend the page-citation experiment.
